@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+html, body { height: 100%; }
+
+body {
+  @apply bg-swiss-gray-50 text-swiss-black antialiased;
+}
+
+.container-grid {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+a { @apply text-swiss-black; }
+
+.header-blur {
+  backdrop-filter: saturate(180%) blur(6px);
+}
